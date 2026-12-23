@@ -1,0 +1,359 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		41EC86948331EFB5B70A2E5D /* PrivateEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6AC92B4A0422FAF19CE55FF /* PrivateEndpoint.swift */; };
+		5EF10CE57CED7FED1D6331F6 /* TrueDepthManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D375B12B771090812A8F34E /* TrueDepthManager.swift */; };
+		79E177E134DDF160B852EDF6 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C33DFD7FEEC2FDE6BEBF15A3 /* ContentView.swift */; };
+		98159FD9DF0220F5AF9B7608 /* WebSocketStreamer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29D1B8BA6249903C6338EE3A /* WebSocketStreamer.swift */; };
+		9EFEE572A47C60D9D5522258 /* SilentSensorApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F5C220CB4D69F2E3D4C0AC3 /* SilentSensorApp.swift */; };
+		C0986A611DED98EC3D15833E /* FaceSampling.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC454CC9FF12A585A570E581 /* FaceSampling.swift */; };
+		CA25C9893CF17AC0B6720D6C /* PacketEncoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA034FD33796289E58D13319 /* PacketEncoder.swift */; };
+		DB09A17FABCABAE1F57D47D4 /* CalibrationLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDB1F56FAFD076FEBEE310F3 /* CalibrationLink.swift */; };
+		EA0186694EC8BDEB58416445 /* InviteScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05E70AA0A536125CC145F871 /* InviteScanner.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		05E70AA0A536125CC145F871 /* InviteScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InviteScanner.swift; sourceTree = "<group>"; };
+		0D375B12B771090812A8F34E /* TrueDepthManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrueDepthManager.swift; sourceTree = "<group>"; };
+		29D1B8BA6249903C6338EE3A /* WebSocketStreamer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebSocketStreamer.swift; sourceTree = "<group>"; };
+		5F5C220CB4D69F2E3D4C0AC3 /* SilentSensorApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SilentSensorApp.swift; sourceTree = "<group>"; };
+		C33DFD7FEEC2FDE6BEBF15A3 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		D6AC92B4A0422FAF19CE55FF /* PrivateEndpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivateEndpoint.swift; sourceTree = "<group>"; };
+		DA034FD33796289E58D13319 /* PacketEncoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PacketEncoder.swift; sourceTree = "<group>"; };
+		E26E13FFCC6A35C358897F37 /* SilentSensor.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = SilentSensor.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FC454CC9FF12A585A570E581 /* FaceSampling.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FaceSampling.swift; sourceTree = "<group>"; };
+		FDB1F56FAFD076FEBEE310F3 /* CalibrationLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalibrationLink.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1484D4DBACD635AEBEA995A3 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				5F5C220CB4D69F2E3D4C0AC3 /* SilentSensorApp.swift */,
+				DBDDCCC6F91B78779A4B18F3 /* Capture */,
+				E76410BAAABEB17A3529B240 /* Models */,
+				E3D73549DF05357E363BB111 /* Transport */,
+				7958C90B74BFA84D1CE8880D /* Views */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		7958C90B74BFA84D1CE8880D /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				C33DFD7FEEC2FDE6BEBF15A3 /* ContentView.swift */,
+				05E70AA0A536125CC145F871 /* InviteScanner.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		B8F79D127CD1E302B3C3846A = {
+			isa = PBXGroup;
+			children = (
+				1484D4DBACD635AEBEA995A3 /* Sources */,
+				CE4989CE64A27BEEA3271D16 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CE4989CE64A27BEEA3271D16 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E26E13FFCC6A35C358897F37 /* SilentSensor.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DBDDCCC6F91B78779A4B18F3 /* Capture */ = {
+			isa = PBXGroup;
+			children = (
+				FC454CC9FF12A585A570E581 /* FaceSampling.swift */,
+				0D375B12B771090812A8F34E /* TrueDepthManager.swift */,
+			);
+			path = Capture;
+			sourceTree = "<group>";
+		};
+		E3D73549DF05357E363BB111 /* Transport */ = {
+			isa = PBXGroup;
+			children = (
+				FDB1F56FAFD076FEBEE310F3 /* CalibrationLink.swift */,
+				D6AC92B4A0422FAF19CE55FF /* PrivateEndpoint.swift */,
+				29D1B8BA6249903C6338EE3A /* WebSocketStreamer.swift */,
+			);
+			path = Transport;
+			sourceTree = "<group>";
+		};
+		E76410BAAABEB17A3529B240 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				DA034FD33796289E58D13319 /* PacketEncoder.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BAD32F251B1B4CCF518B92C7 /* SilentSensor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D0BC2E76D3E191579C1E5C8D /* Build configuration list for PBXNativeTarget "SilentSensor" */;
+			buildPhases = (
+				268D3EAD6CEDA85980CAABAC /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SilentSensor;
+			packageProductDependencies = (
+			);
+			productName = SilentSensor;
+			productReference = E26E13FFCC6A35C358897F37 /* SilentSensor.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EB64C0BD9114D9E3BBF428DE /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					BAD32F251B1B4CCF518B92C7 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 98B9D029B25075B205D905A0 /* Build configuration list for PBXProject "SilentSensor" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = B8F79D127CD1E302B3C3846A;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = CE4989CE64A27BEEA3271D16 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BAD32F251B1B4CCF518B92C7 /* SilentSensor */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		268D3EAD6CEDA85980CAABAC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DB09A17FABCABAE1F57D47D4 /* CalibrationLink.swift in Sources */,
+				79E177E134DDF160B852EDF6 /* ContentView.swift in Sources */,
+				C0986A611DED98EC3D15833E /* FaceSampling.swift in Sources */,
+				EA0186694EC8BDEB58416445 /* InviteScanner.swift in Sources */,
+				CA25C9893CF17AC0B6720D6C /* PacketEncoder.swift in Sources */,
+				41EC86948331EFB5B70A2E5D /* PrivateEndpoint.swift in Sources */,
+				9EFEE572A47C60D9D5522258 /* SilentSensorApp.swift in Sources */,
+				5EF10CE57CED7FED1D6331F6 /* TrueDepthManager.swift in Sources */,
+				98159FD9DF0220F5AF9B7608 /* WebSocketStreamer.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		15DB6E859CC57B1B91398F83 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 4;
+				INFOPLIST_FILE = Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.2.2;
+				PRODUCT_BUNDLE_IDENTIFIER = com.silentinput.sensor;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		7F0A77A8A79FC2F313ADEE17 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 4;
+				INFOPLIST_FILE = Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.2.2;
+				PRODUCT_BUNDLE_IDENTIFIER = com.silentinput.sensor;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		8C3B06C3C1DC9277B96F6A05 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A8C2E307A120B972F2F1E84A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		98B9D029B25075B205D905A0 /* Build configuration list for PBXProject "SilentSensor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8C3B06C3C1DC9277B96F6A05 /* Debug */,
+				A8C2E307A120B972F2F1E84A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D0BC2E76D3E191579C1E5C8D /* Build configuration list for PBXNativeTarget "SilentSensor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				15DB6E859CC57B1B91398F83 /* Debug */,
+				7F0A77A8A79FC2F313ADEE17 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = EB64C0BD9114D9E3BBF428DE /* Project object */;
+}

@@ -1,0 +1,29 @@
+[project]
+name = "silentinput-ml-engine"
+version = "0.2.1a1"
+description = "SilentInput Mac-side multimodal receiver, feature processor, and inference engine"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26.0",
+    "websockets>=13.0",
+    "h5py>=3.11.0",
+    "torch>=2.6,<3",
+    "opencv-python-headless>=4.10,<5",
+    "pyside6-essentials>=6.8,<7",
+    "pypinyin>=0.51,<1",
+    "safetensors>=0.6,<1",
+    "tokenizers>=0.21,<0.24",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+research = [
+    "pyyaml>=6,<7",
+    "setuptools>=80",
+    "six==1.17.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
